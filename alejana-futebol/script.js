@@ -106,10 +106,6 @@ function exibirResultados(pC, pE, pF, pBTTS, evC, evB, kellyC, kellyB, totalGols
     painel.innerHTML = html;
 }
 
-
-
-
-
 // Função para preencher com um cenário de exemplo (ex: Flamengo vs Palmeiras)
 function preencherExemplo() {
     // Odds do Mercado
@@ -118,6 +114,7 @@ function preencherExemplo() {
     document.getElementById('oddFora').value = "3.80";
     document.getElementById('oddOver').value = "1.90";
     document.getElementById('oddUnder').value = "1.90";
+    document.getElementById('oddBTTS').value = "1.85";
 
     // Dados Time Casa (Média de 1.4 gols marcados)
     document.getElementById('golsMCasa').value = "2,1,1,0,3";
